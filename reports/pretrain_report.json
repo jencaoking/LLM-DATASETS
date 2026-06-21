@@ -1,0 +1,40 @@
+{
+  "filename": "pretrain.jsonl",
+  "original_assessment": {
+    "filename": "pretrain.jsonl",
+    "num_records": 1413103,
+    "columns": [
+      "text"
+    ],
+    "numeric_columns": [],
+    "categorical_columns": [
+      "text"
+    ],
+    "missing_values_count": {
+      "text": 0
+    },
+    "missing_values_ratio": {
+      "text": 0.0
+    },
+    "total_missing_ratio": 0.0
+  },
+  "processing_record": {
+    "filename": "pretrain.jsonl",
+    "original_missing": {
+      "text": 0
+    },
+    "missing_handling_strategies": {
+      "text": "mode (培顿·曼宁成为史上首位带领两支不同球队多次进入超级碗的四分卫。他也以 39 岁高龄参加超级碗而成为史上年龄最大的四分卫。过去的记录是由约翰·埃尔维保持的，他在 38岁时带领野马队赢得第 33 届超级碗，目前担任丹佛的橄榄球运营执行副总裁兼总经理。约翰·埃尔维<|im_end|> 培顿·曼宁成为史上首位带领两支不同球队多次进入超级碗的四分卫。他也以 39 岁高龄参加超级碗而成为史上年龄最大的四分卫。过去的记录是由约翰·埃尔维保持的，他在 38岁时带领野马队赢得第 33 届超级碗，目前担任丹佛的橄榄球运营执行副总裁兼总经理。约翰·埃尔维<|im_end|> 培顿·曼宁成为史上首位带领两支不同球队多次进入超级碗的四分卫。他也以 39 岁高龄参加超级碗而成为史上年龄最大的四分卫。过去的记录是由约翰·埃尔维保持的，他在 38岁时带领野马队赢得第 33 届超级碗，目前担任丹佛的橄榄球运营执行副总裁兼总经理。约翰·埃尔维<|im_end|>)"
+    },
+    "final_missing": {
+      "text": 0
+    },
+    "outlier_handling": {}
+  },
+  "summary": {
+    "original_records": 1413103,
+    "final_records": 1413103,
+    "original_total_missing_ratio": 0.0,
+    "final_total_missing_ratio": 0.0
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "filename": "geography_dataset.json",
+  "original_assessment": {
+    "filename": "geography_dataset.json",
+    "num_records": 1000000,
+    "columns": [
+      "explanation",
+      "correct_answer",
+      "difficulty",
+      "question_id",
+      "question",
+      "category",
+      "question_type",
+      "options",
+      "subcategory"
+    ],
+    "numeric_columns": [],
+    "categorical_columns": [
+      "explanation",
+      "correct_answer",
+      "difficulty",
+      "question_id",
+      "question",
+      "category",
+      "question_type",
+      "options",
+      "subcategory"
+    ],
+    "missing_values_count": {
+      "explanation": 0,
+      "correct_answer": 0,
+      "difficulty": 0,
+      "question_id": 0,
+      "question": 0,
+      "category": 0,
+      "question_type": 0,
+      "options": 0,
+      "subcategory": 0
+    },
+    "missing_values_ratio": {
+      "explanation": 0.0,
+      "correct_answer": 0.0,
+      "difficulty": 0.0,
+      "question_id": 0.0,
+      "question": 0.0,
+      "category": 0.0,
+      "question_type": 0.0,
+      "options": 0.0,
+      "subcategory": 0.0
+    },
+    "total_missing_ratio": 0.0
+  },
+  "processing_record": {
+    "filename": "geography_dataset.json",
+    "original_missing": {
+      "explanation": 0,
+      "correct_answer": 0,
+      "difficulty": 0,
+      "question_id": 0,
+      "question": 0,
+      "category": 0,
+      "question_type": 0,
+      "options": 0,
+      "subcategory": 0
+    },
+    "missing_handling_strategies": {
+      "explanation": "mode (地中海气候的特征是夏季炎热干燥，冬季温和多雨。主要分布在南北纬30°-40°的大陆西岸。)",
+      "correct_answer": "mode (B)",
+      "difficulty": "mode (中等)",
+      "question_id": "mode (geo_6728741)",
+      "question": "mode (地中海气候的特征是)",
+      "category": "mode (人文地理)",
+      "question_type": "mode (单选题)",
+      "options": "mode ([\"原料指向型\", \"市场指向型\", \"技术指向型\", \"劳动力指向型\"])",
+      "subcategory": "mode (气候类型)"
+    },
+    "final_missing": {
+      "explanation": 0,
+      "correct_answer": 0,
+      "difficulty": 0,
+      "question_id": 0,
+      "question": 0,
+      "category": 0,
+      "question_type": 0,
+      "options": 0,
+      "subcategory": 0
+    },
+    "outlier_handling": {}
+  },
+  "summary": {
+    "original_records": 1000000,
+    "final_records": 1000000,
+    "original_total_missing_ratio": 0.0,
+    "final_total_missing_ratio": 0.0
+  }
+}

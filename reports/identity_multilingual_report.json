@@ -1,0 +1,40 @@
+{
+  "filename": "identity_multilingual.jsonl",
+  "original_assessment": {
+    "filename": "identity_multilingual.jsonl",
+    "num_records": 10000,
+    "columns": [
+      "conversations"
+    ],
+    "numeric_columns": [],
+    "categorical_columns": [
+      "conversations"
+    ],
+    "missing_values_count": {
+      "conversations": 0
+    },
+    "missing_values_ratio": {
+      "conversations": 0.0
+    },
+    "total_missing_ratio": 0.0
+  },
+  "processing_record": {
+    "filename": "identity_multilingual.jsonl",
+    "original_missing": {
+      "conversations": 0
+    },
+    "missing_handling_strategies": {
+      "conversations": "mode ([{\"role\": \"user\", \"content\": \"感谢\"}, {\"role\": \"assistant\", \"content\": \"您太客气了！我是小鹏，随时为您提供帮助。\"}])"
+    },
+    "final_missing": {
+      "conversations": 0
+    },
+    "outlier_handling": {}
+  },
+  "summary": {
+    "original_records": 10000,
+    "final_records": 10000,
+    "original_total_missing_ratio": 0.0,
+    "final_total_missing_ratio": 0.0
+  }
+}

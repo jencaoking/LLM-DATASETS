@@ -1,0 +1,119 @@
+{
+  "filename": "distill_r1_110k.jsonl",
+  "original_assessment": {
+    "filename": "distill_r1_110k.jsonl",
+    "num_records": 110000,
+    "columns": [
+      "content_tokens_len",
+      "reasoning_content",
+      "input",
+      "reasoning_content_tokens_len",
+      "score",
+      "repo_name",
+      "content",
+      "prompt_tokens_len"
+    ],
+    "numeric_columns": [
+      "content_tokens_len",
+      "reasoning_content_tokens_len",
+      "score",
+      "prompt_tokens_len"
+    ],
+    "categorical_columns": [
+      "reasoning_content",
+      "input",
+      "repo_name",
+      "content"
+    ],
+    "missing_values_count": {
+      "content_tokens_len": 0,
+      "reasoning_content": 0,
+      "input": 1,
+      "reasoning_content_tokens_len": 0,
+      "score": 0,
+      "repo_name": 0,
+      "content": 0,
+      "prompt_tokens_len": 0
+    },
+    "missing_values_ratio": {
+      "content_tokens_len": 0.0,
+      "reasoning_content": 0.0,
+      "input": 0.0009090909090909091,
+      "reasoning_content_tokens_len": 0.0,
+      "score": 0.0,
+      "repo_name": 0.0,
+      "content": 0.0,
+      "prompt_tokens_len": 0.0
+    },
+    "total_missing_ratio": 0.00011363636363636364,
+    "outliers": {
+      "content_tokens_len": {
+        "method": "boxplot",
+        "count": 171,
+        "ratio": 0.15545454545454546,
+        "lower_bound": -611.5,
+        "upper_bound": 1552.5
+      },
+      "reasoning_content_tokens_len": {
+        "method": "boxplot",
+        "count": 13527,
+        "ratio": 12.297272727272727,
+        "lower_bound": -106.5,
+        "upper_bound": 1249.5
+      },
+      "score": {
+        "method": "boxplot",
+        "count": 2797,
+        "ratio": 2.542727272727273,
+        "lower_bound": 5.0,
+        "upper_bound": 13.0
+      },
+      "prompt_tokens_len": {
+        "method": "boxplot",
+        "count": 7878,
+        "ratio": 7.161818181818182,
+        "lower_bound": -32.5,
+        "upper_bound": 91.5
+      }
+    }
+  },
+  "processing_record": {
+    "filename": "distill_r1_110k.jsonl",
+    "original_missing": {
+      "content_tokens_len": 0,
+      "reasoning_content": 0,
+      "input": 1,
+      "reasoning_content_tokens_len": 0,
+      "score": 0,
+      "repo_name": 0,
+      "content": 0,
+      "prompt_tokens_len": 0
+    },
+    "missing_handling_strategies": {
+      "content_tokens_len": "median (468.0)",
+      "reasoning_content_tokens_len": "median (515.0)",
+      "score": "median (9.0)",
+      "prompt_tokens_len": "median (24.0)",
+      "reasoning_content": "mode (您好！我是由中国的深度求索（DeepSeek）公司开发的智能助手DeepSeek-R1。有关模型和产品的详细内容请参考官方文档。\n)",
+      "input": "mode (能给我讲一个寓意深刻的故事吗？)",
+      "repo_name": "mode (coig/neo)",
+      "content": "mode (\n\n您好！我是由中国的深度求索（DeepSeek）公司开发的智能助手DeepSeek-R1。有关模型和产品的详细内容请参考官方文档。)"
+    },
+    "final_missing": {
+      "content_tokens_len": 0,
+      "reasoning_content": 0,
+      "input": 0,
+      "reasoning_content_tokens_len": 0,
+      "score": 0,
+      "repo_name": 0,
+      "content": 0,
+      "prompt_tokens_len": 0
+    }
+  },
+  "summary": {
+    "original_records": 110000,
+    "final_records": 110000,
+    "original_total_missing_ratio": 0.00011363636363636364,
+    "final_total_missing_ratio": 0.0
+  }
+}

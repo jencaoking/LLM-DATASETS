@@ -1,0 +1,54 @@
+{
+  "filename": "math_dataset.json",
+  "original_assessment": {
+    "filename": "math_dataset.json",
+    "num_records": 200000,
+    "columns": [
+      "question",
+      "answer",
+      "id"
+    ],
+    "numeric_columns": [],
+    "categorical_columns": [
+      "question",
+      "answer",
+      "id"
+    ],
+    "missing_values_count": {
+      "question": 0,
+      "answer": 0,
+      "id": 0
+    },
+    "missing_values_ratio": {
+      "question": 0.0,
+      "answer": 0.0,
+      "id": 0.0
+    },
+    "total_missing_ratio": 0.0
+  },
+  "processing_record": {
+    "filename": "math_dataset.json",
+    "original_missing": {
+      "question": 0,
+      "answer": 0,
+      "id": 0
+    },
+    "missing_handling_strategies": {
+      "question": "mode (计算立方体的体积: 边长 = $2$)",
+      "answer": "mode (解: $x = 1$)",
+      "id": "mode (math_041819)"
+    },
+    "final_missing": {
+      "question": 0,
+      "answer": 0,
+      "id": 0
+    },
+    "outlier_handling": {}
+  },
+  "summary": {
+    "original_records": 200000,
+    "final_records": 200000,
+    "original_total_missing_ratio": 0.0,
+    "final_total_missing_ratio": 0.0
+  }
+}

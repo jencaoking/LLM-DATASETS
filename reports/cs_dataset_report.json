@@ -1,0 +1,61 @@
+{
+  "filename": "cs_dataset.json",
+  "original_assessment": {
+    "filename": "cs_dataset.json",
+    "num_records": 200000,
+    "columns": [
+      "question",
+      "category",
+      "answer",
+      "id"
+    ],
+    "numeric_columns": [],
+    "categorical_columns": [
+      "question",
+      "category",
+      "answer",
+      "id"
+    ],
+    "missing_values_count": {
+      "question": 0,
+      "category": 0,
+      "answer": 0,
+      "id": 0
+    },
+    "missing_values_ratio": {
+      "question": 0.0,
+      "category": 0.0,
+      "answer": 0.0,
+      "id": 0.0
+    },
+    "total_missing_ratio": 0.0
+  },
+  "processing_record": {
+    "filename": "cs_dataset.json",
+    "original_missing": {
+      "question": 0,
+      "category": 0,
+      "answer": 0,
+      "id": 0
+    },
+    "missing_handling_strategies": {
+      "question": "mode (什么是人工智能中的强化学习？)",
+      "category": "mode (算法与数据结构)",
+      "answer": "mode (强化学习：强化学习是一种机器学习方法，通过智能体与环境的交互，学习最优策略以最大化累积奖励。。)",
+      "id": "mode (cs_173179)"
+    },
+    "final_missing": {
+      "question": 0,
+      "category": 0,
+      "answer": 0,
+      "id": 0
+    },
+    "outlier_handling": {}
+  },
+  "summary": {
+    "original_records": 200000,
+    "final_records": 200000,
+    "original_total_missing_ratio": 0.0,
+    "final_total_missing_ratio": 0.0
+  }
+}

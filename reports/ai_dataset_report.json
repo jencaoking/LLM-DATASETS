@@ -1,0 +1,54 @@
+{
+  "filename": "ai_dataset.jsonl",
+  "original_assessment": {
+    "filename": "ai_dataset.jsonl",
+    "num_records": 50000,
+    "columns": [
+      "question",
+      "category",
+      "answer"
+    ],
+    "numeric_columns": [],
+    "categorical_columns": [
+      "question",
+      "category",
+      "answer"
+    ],
+    "missing_values_count": {
+      "question": 0,
+      "category": 0,
+      "answer": 0
+    },
+    "missing_values_ratio": {
+      "question": 0.0,
+      "category": 0.0,
+      "answer": 0.0
+    },
+    "total_missing_ratio": 0.0
+  },
+  "processing_record": {
+    "filename": "ai_dataset.jsonl",
+    "original_missing": {
+      "question": 0,
+      "category": 0,
+      "answer": 0
+    },
+    "missing_handling_strategies": {
+      "question": "mode (什么是迁移学习？)",
+      "category": "mode (机器学习基础)",
+      "answer": "mode (池化层是CNN中的重要组件，用于降低特征图的维度，减少计算量和参数数量。常见的池化操作包括最大池化和平均池化。)"
+    },
+    "final_missing": {
+      "question": 0,
+      "category": 0,
+      "answer": 0
+    },
+    "outlier_handling": {}
+  },
+  "summary": {
+    "original_records": 50000,
+    "final_records": 50000,
+    "original_total_missing_ratio": 0.0,
+    "final_total_missing_ratio": 0.0
+  }
+}

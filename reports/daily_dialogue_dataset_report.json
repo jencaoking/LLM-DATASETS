@@ -1,0 +1,54 @@
+{
+  "filename": "daily_dialogue_dataset.json",
+  "original_assessment": {
+    "filename": "daily_dialogue_dataset.json",
+    "num_records": 300000,
+    "columns": [
+      "category",
+      "dialogue",
+      "id"
+    ],
+    "numeric_columns": [],
+    "categorical_columns": [
+      "category",
+      "dialogue",
+      "id"
+    ],
+    "missing_values_count": {
+      "category": 0,
+      "dialogue": 0,
+      "id": 0
+    },
+    "missing_values_ratio": {
+      "category": 0.0,
+      "dialogue": 0.0,
+      "id": 0.0
+    },
+    "total_missing_ratio": 0.0
+  },
+  "processing_record": {
+    "filename": "daily_dialogue_dataset.json",
+    "original_missing": {
+      "category": 0,
+      "dialogue": 0,
+      "id": 0
+    },
+    "missing_handling_strategies": {
+      "category": "mode (工作沟通)",
+      "dialogue": "mode ([{\"role\": \"经理\", \"text\": \"明天上午有个会议，请准时参加。\"}, {\"role\": \"助理\", \"text\": \"好的，我会通知相关人员。\"}, {\"role\": \"经理\", \"text\": \"会议资料准备好了吗？\"}, {\"role\": \"助理\", \"text\": \"已经准备好了，稍后发给您。\"}])",
+      "id": "mode (dialogue_378883)"
+    },
+    "final_missing": {
+      "category": 0,
+      "dialogue": 0,
+      "id": 0
+    },
+    "outlier_handling": {}
+  },
+  "summary": {
+    "original_records": 300000,
+    "final_records": 300000,
+    "original_total_missing_ratio": 0.0,
+    "final_total_missing_ratio": 0.0
+  }
+}
